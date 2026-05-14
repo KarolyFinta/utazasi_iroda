@@ -9,12 +9,13 @@ body {
     
 }
 
-* img {
+img {
     width: 100%;
     border-radius: 10px;
 }
-* a {
+a {
     text-decoration: none;
+    color: white;
 }
 
 header {
