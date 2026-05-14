@@ -1,0 +1,131 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(https://blog.szallas.hu/wp-content/uploads/2023/04/Dubrovnik_shutterstock_2132073435-scaled.jpg);
+    background-repeat:no-repeat;
+    margin: 0;
+    
+}
+
+* img {
+    width: 100%;
+    border-radius: 10px;
+}
+* a {
+    text-decoration: none;
+}
+
+header {
+    text-align: center;
+    background-color:rgb(13, 153, 158) ;
+    border-radius: 10px;
+    color: rgb(240, 241, 224);
+    margin: 10px;
+
+}
+
+nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2px;
+}
+
+nav a{
+    
+    color: rgb(240, 241, 224);
+    background-color: rgb(10, 124, 128);
+    font-size: 20px;
+}
+
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    gap: 20px;
+}
+
+.asiderendezes {
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 5px;
+}
+
+
+#ceg {
+    color: rgb(10, 124, 128);
+    background-color: rgba(175, 175, 175, 0.521);
+    border-radius: 10px;
+    padding: 10px;
+    margin-left: 15px;
+    margin-right: 15px;
+    max-height: 50px;
+}
+
+article {
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+}
+#reklamszoveg {
+    color: rgb(10, 124, 128);
+    background-color: rgba(175, 175, 175, 0.521);
+    border-radius: 10px;
+    padding: 10px;
+    margin-left: 15px;
+    margin-right: 15px;
+    font-size: 30px;
+}
+
+#dizajnkep {
+    max-height: 300px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.tarolo {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    padding: 10px;
+    gap: 5px;
+}
+.kartyak {
+    border-radius: 10px;
+    background-color: rgba(175, 175, 175, 0.521);;
+    padding: 8px;
+
+}
+
+footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    height: 230px;
+    background-color: rgb(10, 124, 128);
+    text-align: center;
+    margin-top: 10px;
+    width: 100% auto;
+}
+.footertartalom {
+    padding: 10px;
+}
+footer img {
+    width: 50px;
+}
+
+
+#elerhetoseg {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+@media screen and (max-width:600px) {
+    main {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+}
